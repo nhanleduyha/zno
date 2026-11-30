@@ -84,7 +84,7 @@ footer{text-align:center;color:var(--ink2);font-size:13px;padding:20px}
 <header class="top">
   <div class="org">TRƯỜNG CAO ĐẲNG ĐIỆN LỰC MIỀN TRUNG · Chuyên đề bồi dưỡng lớp Kiểm định thiết bị điện – Công ty Dịch vụ Điện lực miền Trung</div>
   <h1>Đánh giá tình trạng chống sét van ZnO 22 kV<br>bằng phân tích dạng sóng dòng điện rò</h1>
-  <div class="meta">Giảng viên: ThS. Lê Duy Nhân · Thời lượng: 1 buổi (45 phút lý thuyết + thực hành đo và phân tích số liệu)</div>
+  <div class="meta">Tác giả: ThS. Lê Duy Nhân – Trưởng phòng · Nguyễn Văn Đông – Chuyên viên · Đơn vị: Phòng QLKH&amp;QHQT CEPC<br>Thời lượng: 1 buổi (45 phút lý thuyết + thực hành đo và phân tích số liệu)</div>
   <div class="btns">
     <button class="btn w" onclick="openDeck(0)">▶ Trình chiếu bài giảng</button>
     <a class="btn o" href="https://chamdat.iot.cdmt.vn/#!/1" target="_blank" rel="noopener">● Mở phần mềm đo trực tuyến</a>
@@ -435,7 +435,7 @@ footer{text-align:center;color:var(--ink2);font-size:13px;padding:20px}
 
 </main>
 </div>
-<footer>Tài liệu chuyên đề · ThS. Lê Duy Nhân · Trường Cao đẳng Điện lực miền Trung · 12/2026</footer>
+<footer>Tài liệu chuyên đề · ThS. Lê Duy Nhân – Trưởng phòng · Nguyễn Văn Đông – Chuyên viên · Phòng QLKH&amp;QHQT · Trường Cao đẳng Điện lực miền Trung · 12/2026</footer>
 
 <!-- ================= SLIDES ================= -->
 <div id="deck"><div class="stage" id="stage">
@@ -444,7 +444,7 @@ footer{text-align:center;color:var(--ink2);font-size:13px;padding:20px}
   <div class="sub">TRƯỜNG CAO ĐẲNG ĐIỆN LỰC MIỀN TRUNG</div>
   <h1>Đánh giá tình trạng chống sét van ZnO 22 kV<br>bằng phân tích dạng sóng dòng điện rò</h1>
   <div>Chuyên đề bồi dưỡng lớp Kiểm định thiết bị điện<br>Công ty Dịch vụ Điện lực miền Trung</div>
-  <div style="margin-top:1.2em" class="sub">ThS. Lê Duy Nhân</div>
+  <div style="margin-top:1.2em" class="sub">ThS. Lê Duy Nhân – Trưởng phòng<br>Nguyễn Văn Đông – Chuyên viên<br>Phòng QLKH&amp;QHQT CEPC</div>
 </div>
 
 <div class="slide"><h2>Nội dung</h2>
@@ -550,7 +550,7 @@ footer{text-align:center;color:var(--ink2);font-size:13px;padding:20px}
 
 <div class="slide title"><h1>Cảm ơn và mời thực hành</h1>
   <div>Phần mềm đo trực tuyến: <b>https://chamdat.iot.cdmt.vn</b></div>
-  <div class="sub" style="margin-top:.8em">ThS. Lê Duy Nhân · Trường Cao đẳng Điện lực miền Trung</div>
+  <div class="sub" style="margin-top:.8em">ThS. Lê Duy Nhân · Nguyễn Văn Đông<br>Phòng QLKH&amp;QHQT – Trường Cao đẳng Điện lực miền Trung</div>
 </div>
 
 <div class="prog" id="prog"></div>
@@ -564,7 +564,7 @@ document.getElementById('svgUI').innerHTML=document.querySelector('#s1 svg').out
 document.getElementById('svgSys').innerHTML=document.querySelector('#s8 svg').outerHTML;
 ['svgUI','svgSys'].forEach(function(id){var s=document.querySelector('#'+id+' svg');s.style.maxHeight='100%';s.style.width='100%';s.style.borderRadius='8px';});
 slides.forEach(function(s,i){
-  if(!s.classList.contains('title')){var f=document.createElement('div');f.className='foot';f.innerHTML='<span>Đánh giá chống sét van ZnO 22 kV · ThS. Lê Duy Nhân</span><span>'+(i+1)+' / '+slides.length+'</span>';s.appendChild(f);}
+  if(!s.classList.contains('title')){var f=document.createElement('div');f.className='foot';f.innerHTML='<span>Đánh giá chống sét van ZnO 22 kV · Lê Duy Nhân, Nguyễn Văn Đông</span><span>'+(i+1)+' / '+slides.length+'</span>';s.appendChild(f);}
   var b=document.createElement('button'),h=s.querySelector('h2,h1');
   b.innerHTML='<span>'+(i+1)+'</span>'+(h?h.innerHTML.replace(/<br>/g,' '):'');b.onclick=function(){openDeck(i)};document.getElementById('thumbs').appendChild(b);
 });
